@@ -68,7 +68,7 @@ Odsek 2 určuje vzťah k Občianskemu zákonníku. Na práva a povinnosti vlastn
 
 Odsek 3 obsahuje zákaz drobenia: pri prevode alebo prechode podielu nesmie vzniknúť podiel, ktorému zodpovedá výmera menšia ako 2 000 m2. Výnimkou je zlúčenie podielov, pri ktorom sa celková situácia zlepšuje, hoci výsledný podiel môže byť stále menší. Pravidlo sa vzťahuje aj na dedenie (prechod).
 
-Príklad: Vlastník podielu zodpovedajúceho 3 000 m2 nemôže previesť na kupujúceho polovicu podielu (1 500 m2); môže však previesť celý podiel alebo časť, pri ktorej zostanú obidva výsledné podiely aspoň na hranici 2 000 m2.
+Príklad: Vlastník podielu zodpovedajúceho 3 000 m2 nemôže previesť na kupujúceho polovicu podielu (1 500 m2), lebo by vznikli dva podiely pod hranicou 2 000 m2; môže však previesť celý podiel. Vlastník podielu zodpovedajúceho 5 000 m2 môže previesť časť zodpovedajúcu 2 500 m2, pretože obidva výsledné podiely dosahujú aspoň 2 000 m2.
 
 #### Založenie a vznik spoločenstva
 
