@@ -35,7 +35,7 @@ Ku každému ustanoveniu je uvedené doslovné znenie vrátane poznámok pod či
 
 ## Metóda
 
-Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex; uložené HTML je overené kontrolným súčtom SHA-256 a zhoda textu komentára so zdrojom sa overuje automaticky. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné právne predpisy sa spomínajú len tak, ako ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
+Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex; uložené HTML je overené kontrolným súčtom SHA-256 a zhoda textu komentára so zdrojom sa overuje automaticky. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné právne predpisy sa spomínajú len tak, ako ich uvádza samotný zákon alebo jeho poznámky pod čiarou.
 
 ## Licencia a výhrada
 

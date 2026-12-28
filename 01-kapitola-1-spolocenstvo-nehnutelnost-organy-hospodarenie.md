@@ -36,6 +36,11 @@ Odsek 2 rozširuje pôsobnosť aj na situáciu, keď spoločenstvo zaniklo, ale 
 
 Príklad: Urbárske spoločenstvo bolo po likvidácii vymazané z registra. Spoluvlastníci lesa, ktorý tvorí spoločnú nehnuteľnosť, chcú predať podiel tretej osobe; aj bez existencie spoločenstva musia postupovať podľa pravidiel tohto zákona o prevode podielov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/33/2025](https://obcan.justice.sk/content/public/item/552846a7-ee2e-4816-837e-1bff27976d2f) — 17. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-33-2025.md)
+  > „Pozemkové spoločenstvo združuje vlastníkov pozemkov, pričom títo spoločne rozhodujú o hospodárení s ich pozemkami, resp. na ich pozemkoch. Uvedené je možné oprieť o § 1 zákona č. 97/2013 Z. z. o pozemkových spoločenstvách v účinnom znení (ďalej len „zákon o pozemkových spoločenstvách“) ďalej dotváraný nasledujúcimi ustanoveniami tohto zákona. Pozemkové spoločenstvá teda vykonávajú svoju činnosť priamo na základe vôle svojich členov.“
+
 ### § 2
 
 **Znenie predpisu:**
@@ -109,6 +114,12 @@ Odsek 2 ustanovuje konštitutívny účinok zápisu do registra – spoločenstv
 Odsek 3 upravuje názov: povinný dodatok „pozemkové spoločenstvo“, „pozem. spol.“ alebo „p. s.“ a zákaz zhody s názvom iného spoločenstva. Súlad názvu skúma okresný úrad pri zápise.
 
 Príklad: Na zhromaždení vlastníkov sa za založenie vysloví 55 % podielov. Spoločenstvo je založené, ale ako právnická osoba vznikne až dňom zápisu do registra; dovtedy nemôže samostatne uzatvárať zmluvy.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1KO/20/2018](https://obcan.justice.sk/content/public/item/a27a5d89-08ac-4d59-90cd-3dc250cdcfe5) — 21. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1KO-20-2018.md)
+  > „Vychádzajúc z uvedenej zákonnej úpravy hlavným podkladom pre fungovanie spoločenstva je zmluva o spoločenstve uzatvorená v zákonom ustanovenej písomnej forme. Zákon o pozemkových spoločenstvách v § 5 ods.1 určuje obligatórne náležitosti tejto zmluvy a nepriamo poukazuje na jej funkcie. Prvou funkciou je úprava princípov a fungovanie spoločenstiev. Druhou je hmotný základ hospodárenia spoločenstva upravený v § 5 ods. 1 písm. a/ vo forme majetkovej podstaty.“
+  *Poznámka:* Odkaz na § 5 ods. 1 písm. a) sa vzťahuje na staršie znenie; v aktuálnom znení písm. a) upravuje názov spoločenstva.
 
 ### § 5
 
@@ -236,6 +247,14 @@ Odsek 3 vylučuje, aby vznik nového pozemku v rámci spoločnej nehnuteľnosti 
 
 Príklad: Obec potrebuje pre stavbu cesty 0,5 ha zo spoločnej nehnuteľnosti. Zhromaždenie rozhodne o oddelení a po zápise geometrického plánu v katastri sa táto parcela stane samostatným pozemkom, ktorý môžu vlastníci previesť podľa § 9 ods. 12.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžr/8/2017](https://obcan.justice.sk/content/public/item/db829c31-1543-4c65-b538-d6c351bbaf8f) — 16. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžr-8-2017.md)
+  > „Významným pre definíciu tohto pojmu bolo rozhodnutie Ústavného súdu Slovenskej republiky III. US 154/2010, v zmysle ktorého „pojem spoločná nehnuteľnosť sa vzťahuje na celý majetkový substrát pozemkového spoločenstva, keďže každý spoluvlastník môže mať len jeden podiel spoločnej nehnuteľnosti, ktorý je vyjadrený zlomkom k celku“.“
+  >
+  > „Spoločnú nehnuteľnosť môžu tvoriť pozemky, ktoré nemajú spoločné hranice a dokonca sa môžu nachádzať v rôznych katastrálnych územiach.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 8 ods. 1, podľa ktorého podielové spoluvlastníctvo spoločnej nehnuteľnosti nebolo možné zrušiť a vyporiadať podľa všeobecných ustanovení; aktuálne znenie odkazuje na osobitný predpis.
+
 ### § 9 — Vlastník podielu spoločnej nehnuteľnosti
 
 **Znenie predpisu:**
@@ -290,6 +309,13 @@ Odseky 12 až 15 sa týkajú oddelenej časti (§ 8 ods. 2): zmluvu možno uzavr
 
 Príklad: Člen chce predať podiel susedovi, ktorý nie je spoluvlastníkom. Najprv ho musí ponúknuť ostatným vlastníkom (napr. cez výbor, ktorý ponuku zaradí do programu zhromaždenia podľa § 14 ods. 3); až keď nikto neprejaví záujem, môže podiel predať susedovi.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/4/2024](https://obcan.justice.sk/content/public/item/b8b65078-ff5f-47b8-80df-55362c4ed5c6) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-4-2024.md)
+  > „Ak je na jednom liste vlastníctva zapísaných viacero nehnuteľností v podielovom spoluvlastníctve, je potrebné si uvedomiť, že sa jedná len o formu vedenia evidencie, pretože každá takáto nehnuteľnosť by mohla byť zapísaná aj na samostatnom liste vlastníctve.“
+  >
+  > „Odlišným je len prípad prevodu spoluvlastníckeho podielu na spoločnej nehnuteľnosti, kedy vzhľadom na nedeliteľnosť spoločnej nehnuteľnosti … je možné previesť podiel súčasne len na všetkých pozemkoch tvoriacich spoločnú nehnuteľnosť, čo sa následne má odzrkadliť aj na výške kúpnej ceny uvedenej v ponuke adresovanej ostatným spoluvlastníkom spoločnej nehnuteľnosti“
+
 #### Fond
 
 ### § 10
@@ -337,6 +363,13 @@ Odsek 5 dáva fondu procesné oprávnenie konať pred súdom alebo orgánom vere
 Odseky 6 a 7 vymedzujú výnimky: podiely na územiach potrebných na obranu štátu a podiely, ktoré sa stali vlastníctvom štátu podľa predpisu o ochrane prírody, spravuje právnická osoba podľa osobitných predpisov; podiely spravované organizáciou ochrany prírody a krajiny spravuje táto organizácia, na ktorú sa primerane použijú ustanovenia o fonde.
 
 Príklad: V spoločenstve je 8 % podielov nezistených vlastníkov. Fond s nimi nakladá, pri voľbe výboru však nehlasuje; pri rozhodovaní o zmene stanov sa jeho hlasy počítajú.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/94/2024](https://obcan.justice.sk/content/public/item/29a3a8f9-2796-4911-b3f6-39cbab45ae44) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-94-2024.md)
+  > „Okruh nezistených vlastníkov vymedzuje v zmysle poznámky pod čiarou č. 18 zákon č. 180/1995 Z. z. o niektorých opatreniach na usporiadanie vlastníctva k pozemkom (ďalej len „zákon č. 180/1995 Z. z.“).“
+  >
+  > „Inštitút „nezistených vlastníkov“ súvisí s ambíciou štátu/zákonodarcu, v rámci konaní o obnove evidencie niektorých pozemkov a právnych vzťahov k nim, vytvoriť registre obnovenej evidencie pozemkov („ROEP“) na celom území Slovenskej republiky a na ich základe v súboroch geodetických informácií a v súboroch popisných informácií docieliť úplnú resp. komplexnú evidenciu právnych vzťahov ku každej parcele (určeného operátu) na celok.“
 
 ### § 11
 
@@ -388,6 +421,13 @@ Odsek 7 kladie náklady na určenie hodnoty, technické podklady a správne popl
 
 Príklad: Fond ponúkne cez výbor štátny podiel s lehotou 60 dní. Spoločenstvo v mene všetkých vlastníkov podá žiadosť; zmluva sa uzavrie so splátkami na päť rokov a až do zaplatenia nemôžu nadobúdatelia podiel ďalej previesť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/101/2023](https://obcan.justice.sk/content/public/item/79c767fa-839a-4e2e-adcf-9c5157280b14) — 26. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-101-2023.md)
+  > „Dovolací súd na Otázku č. 1 odpovedá tak, že problematiku predkupného práva v súvislosti s prevodom podielu na spoločnej nehnuteľnosti upravuje zákon č. 97/2013 Z. z. v § 9 ods. 7 a 8. Na prevod podielu na spoločnej nehnuteľnosti medzi členmi pozemkového spoločenstva sa podľa § 9 ods. 7 zákona č. 97/2013 Z. z. nevzťahuje všeobecné ustanovenie o predkupnom práve, t. j. ustanovenia Občianskeho zákonníka o predkupnom práve, s výnimkou prevodu podľa § 11 ods. 2 zákona č. 97/2013 Z. z. Inak povedané, všeobecné ustanovenia Občianskeho zákonníka o predkupnom práve sa uplatnia, ak ide o prevod podľa § 11 ods. 2 zákona č. 97/2013 Z. z., ktorý upravuje predkupné právo k podielom na spoločnej nehnuteľnosti v správe Slovenského pozemkového fondu (ďalej len „fond“), t. j. predkupné právo k podielom na spoločnej nehnuteľnosti vo vlastníctve štátu.“
+  >
+  > „Pre prípad, ak vlastník podielu na spoločnej nehnuteľnosti prevádza svoj spoluvlastnícky podiel na osobu, ktorá už na príslušnej spoločnej nehnuteľnosti vlastní podiel, nie je ustanovené predkupné právo vlastníkov podielov na príslušnej spoločnej nehnuteľnosti - výnimkou je len prípad prevodu podielu na spoločnej nehnuteľnosti v správe fondu.“
+
 ### § 12 — Vlastník spoločne obhospodarovanej nehnuteľnosti
 
 **Znenie predpisu:**
@@ -413,6 +453,11 @@ Odsek 4 viaže vznik a zánik členstva na prevod alebo prechod vlastníctva a n
 Odsek 5 určuje pomer účasti podľa výmery pozemku člena voči celkovej výmere všetkých spoločne obhospodarovaných nehnuteľností. Na rozdiel od § 9 ods. 4 ide o dispozitívne pravidlo – zmluva, stanovy alebo zhromaždenie môžu určiť iný pomer (napr. podľa bonity pôdy).
 
 Príklad: Desať vlastníkov lúk sa dohodne na spoločnom obhospodarovaní. Ak jeden z nich po piatich rokoch vypovie zmluvu, musí spoločenstvu uhradiť náklady, ktoré účelne vynaložilo na hnojenie a kosenie jeho lúky, a jeho pozemok sa z obhospodarovania vyčlení.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/225/2017](https://www.nsud.sk/data/att/645/539469.238e93.pdf) — 30. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-225-2017.md)
+  > „Dovolací súd považuje za potrebné poznamenať, že odvolací súd správne poukázal na vymedzenie pojmu spoločná nehnuteľnosť na účely pozemkového spoločenstva v platnej právnej úprave … Správne konštatoval, že len samotná okolnosť, že časť pozemkov žalobkyne je v užívaní žalovaného, neumožňuje záver o jej členstve u žalovaného, pretože platná právna úprava nespája s touto okolnosťou bez ďalšieho právne účinky vzniku členstva v pozemkovom spoločenstve, a to či už jedného alebo druhého typu.“
 
 #### Orgány spoločenstva
 
@@ -449,6 +494,13 @@ Odsek 4 rozlišuje volebné obdobie (najviac päť rokov, určené zmluvou alebo
 Odsek 5 deleguje podrobnosti (ustanovenie orgánov, náhradníci, činnosť) na zmluvu alebo stanovy.
 
 Príklad: Zhromaždenie zvolí do výboru člena, ktorý kandidatúru oznámil ústne až počas zasadnutia. Voľba nespĺňa podmienku písomného oznámenia podľa odseku 2; rozhodnutie zhromaždenia je v tejto časti v rozpore so zákonom a prehlasovaní členovia sa môžu obrátiť na súd podľa § 15 ods. 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/16/2023](https://obcan.justice.sk/content/public/item/0fc750b5-967a-49df-ba5b-344d9a6dc327) — 19. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-16-2023.md)
+  > „Kasačný súd poznamenáva, že výpis z registra pozemkových spoločenstiev hoc informuje o osobách vo funkcii člena výboru pozemkového spoločenstva alebo osobe predsedu pozemkového spoločenstva, tento údaj je možné akceptovať len v kolerácii so zákonnou úpravou. Volebné obdobie orgánov pozemkového spoločenstva nesmie v zmysle § 13 ods. 4 zákona č. 97/2013 Z.z. presiahnuť dobu 5 rokov, pričom rovnakú dĺžku funkčného obdobia určovali členom výboru i zmluva o založení pozemkového spoločenstva.“
+  >
+  > „Je nutné dodať, že uplynutie funkčného obdobia členom výboru je objektívny fakt, na ktorý nemá vplyv žiadna iná právna skutočnosť, ani (ako v danom prípade) rozhodnutie súdu o neplatnosti odvolania niektorých členov výboru na zhromaždení pozemkového spoločenstva“
 
 ### § 14
 
@@ -506,6 +558,11 @@ Odsek 8 obsahuje dôležité pravidlo o následkoch procesnej vady: nedodržanie
 
 Príklad: Pozvánky boli odoslané 27 dní pred zasadnutím. Ak zhromaždenie schválilo účtovnú závierku nadpolovičnou väčšinou podľa § 15 ods. 2, rozhodnutie je platné napriek nedodržaniu 30-dňovej lehoty.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/16/2023](https://obcan.justice.sk/content/public/item/0fc750b5-967a-49df-ba5b-344d9a6dc327) — 19. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-16-2023.md)
+  > „V prvom rade je nutné povedať, že zákon č. 97/2013 Z.z. nepredpisuje osobitnú formu rozhodnutí zhromaždenia pozemkového spoločenstva. Nemusí ísť teda ani o uznesenie, je právne bez významu, aké pomenovanie sa v zápisnici zvolí. Pokiaľ zákonodarca vymedzil zhromaždeniu pozemkového spoločenstva v § 14 zákona č. 97/2013 Z.z. jeho pôsobnosť rozhodovať v určitých veciach, je logickým záver, že obsah takéhoto rozhodnutia musí byť písomný, keďže sa ním pozemkové spoločenstvo prezentuje smerom k svojim členom, k tretím osobám a k správnym orgánom. Zo slov uvedených v takomto rozhodnutí musí byť zrejmá vôľa hlasujúcich členov pozemkového spoločenstva.“
+
 ### § 15
 
 **Znenie predpisu:**
@@ -531,6 +588,11 @@ Odsek 3 vylučuje zo započítania hlasy neznámych členov, ktorých podiel nes
 Odseky 4 a 5 umožňujú prekonať nízku účasť. Čiastkové schôdze sú súčasťou jedného zasadnutia, majú rovnaký program, každý člen hlasuje len raz a hlasy sa sčítavajú. Mimoriadne zasadnutie možno zvolať, ak sa riadneho zhromaždenia nezúčastnila potrebná väčšina; rozhoduje sa väčšinou prítomných, nie však o zásadných veciach podľa § 14 ods. 7 písm. a), b), d), e), i) a j).
 
 Príklad: Na riadnom zasadnutí sa zúčastní 35 % hlasov. Výbor zvolá mimoriadne zasadnutie, ktoré zvolí nový výbor väčšinou prítomných; o zmene stanov však na ňom rozhodnúť nemožno.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/19/2018](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf) — 30. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-19-2018.md)
+  > „Rovnako je minimálne sporná analógia spoločenstva vlastníkov bytov, a teda právna úprava zákona o vlastníctve bytov a nebytových priestorov (zákon č. 182/1993 Z. z.), a to vzhľadom na špecifickosť a osobitosť pozemkových spoločenstiev. Berúc do úvahy historický vývoj pozemkových spoločenstiev v kontexte meniacich sa právnych úprav, v znení nových zákonov (č. 181/1995 Z. z. a č. 97/2013 Z. z.), dôvodových správ, ako aj odbornej literatúry, dovolací súd konštatuje, že žaloba proti rozhodnutiu zhromaždenia pozemkového spoločenstva bude podaná včas, ak bude podaná v trojročnej premlčacej lehote, ktorá sa bude počítať odo dňa prijatia rozhodnutia zhromaždenia.“
 
 ### § 16
 
@@ -579,6 +641,16 @@ Odsek 6 pripúšťa odmenu, ktorej výšku určuje zhromaždenie.
 Odsek 7 rieši výbor, ktorému uplynulo funkčné obdobie alebo nemá troch členov. Až do zvolenia nového výboru môže vykonávať len taxatívne vymenované úkony: zvolanie zhromaždenia na voľbu, asanačnú ťažbu a ochranu lesa, úkony súvisiace s daňovou povinnosťou a úkony na odvrátenie ohrozenia života, zdravia alebo škody. Ide o vyváženie medzi právnou istotou a potrebou zabezpečiť nevyhnutnú prevádzku.
 
 Príklad: Výboru uplynulo funkčné obdobie, nový výbor nebol zvolený a les napadol podkôrny hmyz. Výbor môže zabezpečiť asanačnú ťažbu a podať daňové priznanie, nemôže však uzavrieť novú nájomnú zmluvu na poľovný revír.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/16/2023](https://obcan.justice.sk/content/public/item/0fc750b5-967a-49df-ba5b-344d9a6dc327) — 19. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-16-2023.md)
+  > „Kasačný súd k tomu dodáva, že výbor po uplynutí svojho mandátu môže okrem úkonov smerujúcich k zvolaniu zasadnutia zhromaždenia na voľbu výboru zabezpečiť ešte náhodnú ťažbu a činnosť zameranú na ochranu lesa alebo vykonať úkony súvisiace s plnením daňovej povinnosti alebo úkony nevyhnutné na odvrátenie ohrozenia života, zdravia alebo škody na majetku. Iné úkony, teda ani brániť zvolaniu zasadnutia zhromaždenia na voľbu výboru, výbor po uplynutí svojho mandátu nemôže.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 16 ods. 7 písm. b), ktoré hovorilo o náhodnej ťažbe; aktuálne znenie uvádza asanačnú ťažbu.
+- *NSS SR* [3Svk/39/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-39-2023.md)
+  > „K otázke aktívnej legitimácie spoločenstva kasačný súd len poukazuje na Nález Ústavného súdu Slovenskej republiky sp. zn. III. ÚS 425/2023 z 8. februára 2024, v zmysle ktorého „ustanovenie § 16 ods. 2 písm. a) zákona č. 97/2013 Z. z. o pozemkových spoločenstvách v znení neskorších predpisov je potrebné vykladať tak, že vo vzťahu k súdu koná pozemkové spoločenstvo, nie výbor. Pozemkové spoločenstvo koná prostredníctvom výboru, ktorý je jeho štatutárnym orgánom (§ 16 ods. 1). Vymáhanie nárokov priamo pozemkovým spoločenstvom, ktoré takto napĺňa svoje oprávnenia zverené mu § 19 zákona o pozemkových spoločenstvách, tak umožňuje, aby v mene jednotlivých spoluvlastníkov konalo priamo pozemkové spoločenstvo“.“
+- *NS SR* [8Cdo/31/2018](https://www.nsud.sk/data/att/834/525998.d39d22.pdf) — 15. 4. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-31-2018.md)
+  > „K otázke výkladu (interpretácie) ustanovenia … dovolací súd uvádza, že Výbor je predovšetkým výkonným a štatutárnym orgánom spoločenstva (§ 16 ods. 1). Ide o obligatórny orgán spoločenstva, prostredníctvom ktorého spoločenstvo koná navonok. Samotný výbor však nemá právnu subjektivitu, právnickou osobou nie je výbor, ale spoločenstvo ako také.“
 
 ### § 17
 

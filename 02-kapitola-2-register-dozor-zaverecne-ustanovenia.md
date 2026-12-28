@@ -76,6 +76,12 @@ Odsek 3 upravuje publicitu. Register je verejne prístupný cez informačný sys
 
 Príklad: Poľovnícke združenie chce uzavrieť zmluvu so spoločenstvom. Z verejne prístupného registra si overí, kto je predsedom a kto je zapísaný ako poverený člen výboru, ktorý ho zastupuje v neprítomnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/22/2023](https://obcan.justice.sk/content/public/item/64d851f4-39f0-483f-89ad-9c929f19c8c8) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-22-2023.md)
+  > „Z ustanovenia § 23 ods. 1 a 2 zákona č. 97/2013 Z. z. v znení účinnom do 30. júna 2018 jasne vyplýva taxatívny výpočet údajov a ich zmien, ktoré sa do registra pozemkových spoločenstiev zapisujú. V takto vymedzenom výpočte údajov sa však špecifikácia parciel, resp. vymedzenie podielov jednotlivých vlastníkov, ktorí sú členmi pozemkového spoločenstva, tak ako to žiadal správny súd vo svojom uznesení, nenachádza.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 23 účinného do 30. 6. 2018.
+
 ### § 24
 
 **Znenie predpisu:**
@@ -158,6 +164,14 @@ Odseky 3 až 5 upravujú obsah oznamu o skončení likvidácie a lehoty: predsed
 
 Príklad: Zhromaždenie 1. júna zvolí nový výbor. Predseda musí do 30. júna podať oznam s priloženým rozhodnutím zhromaždenia; zápisom sa len zosúlaďuje register so skutočným stavom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/62/2022](https://obcan.justice.sk/content/public/item/4559f8e6-f172-4b4f-a658-59e0358faa39) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-62-2022.md)
+  > „Kasačný súd sa teda nestotožnil s argumentáciou sťažovateľa, že účastníkmi konania o zmene zápisu v registri sú spoločenstvo a členovia spoločenstva, pretože toto nemá oporu v právnej úprave platnej v čase vydania rozhodnutia o autoremedúre (aj v čase vydania napadnutého rozhodnutia).“
+  >
+  > „Pokiaľ sťažovateľ v kasačnej sťažnosti tvrdil, že v konaní o zmene zápisu v registri sú účastníkmi spoločenstvo a členovia spoločenstva, takéto vymedzenie jednak sa zrejme opieralo o znenie § 26 ods. 1 zákona č. 97/2013 Z. z. v znení účinnom po 30.06.2018, t.j. nie v rozhodnom čase a aj toto nové ustanovenie sa týka iného typu konania - o zápise spoločenstva do registra (pričom v súčasnom znení tohto zákona sa o zmene zápisu údajov v registri nevedie správne konanie, ale zmena zápisu má len evidenčný charakter).“
+  *Poznámka:* Rozhodnutie posudzuje konanie o zmene zápisu podľa znenia účinného od 27. 2. 2014 do 30. 6. 2018.
+
 ### § 26
 
 **Znenie predpisu:**
@@ -201,6 +215,11 @@ Odsek 4 zjednodušuje formu: nevyhotovuje sa písomné rozhodnutie, ale zápis s
 Odsek 5 umožňuje doručovanie verejnou vyhláškou, ak je v konaní viac ako 20 účastníkov – pri spoločenstvách so stovkami členov je to jediný praktický spôsob doručovania.
 
 Príklad: Spoločenstvo má 340 členov. Okresný úrad im písomnosti v konaní o zápise doručuje verejnou vyhláškou; predsedovi po zápise vydá potvrdenie a fondu zašle oznam o zápise.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžk/7/2019](https://obcan.justice.sk/content/public/item/3eebbd1d-4815-4b83-8882-50394dcb6394) — 29. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-7-2019.md)
+  > „V praxi sú takýmito opatreniami najmä … registrácia alebo zmena v registri pozemkových spoločenstiev podľa § 26 ods. 3 zákona č. 97/2013 Z. z. o pozemkových spoločenstvách, … Opatrenie je tak podobne ako rozhodnutie definované prostredníctvom procesu prijatia, formy a právnych účinkov.“
 
 ### § 26a
 
@@ -377,6 +396,12 @@ Odsek 8 je procesným pravidlom pre súdne a správne konania o spoločnej nehnu
 Odsek 11 odkazuje pri spoločnej nehnuteľnosti zaniknutých spoločenstiev na primerané použitie § 8 a § 11. Odsek 12 zachováva doterajšie zakladacie zmluvy ako zmluvy o spoločenstve. Odsek 14 obmedzuje prechod práv a povinností zo spoločenstva bez právnej subjektivity na nové spoločenstvo len na tie, ktoré vznikli vlastníkom v súvislosti s obhospodarovaním. Odsek 15 zachováva rezervu na lesnú pestovnú činnosť v sume vložených prostriedkov.
 
 Príklad: V súdnom spore o určenie vlastníctva k časti lesa, začatom v roku 2012, na strane žalobcov vystupovalo 250 spoluvlastníkov. Po zápise spoločenstva postačovalo doručovať písomnosti členom výboru, ktorí informovali ostatných.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžp/11/2013](https://obcan.justice.sk/content/public/item/169e880a-c4a1-4d96-9fd5-68c1b13663dd) — 31. 3. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžp-11-2013.md)
+  > „Najvyšší súd považuje za potrebné uviesť ešte dve skutočnosti. Po prvé, absenciu spôsobilosti byť účastníkom občianskoprávneho konania (vrátane konania v správnom súdnictve) v momente podania opravného prostriedku by nebolo možné zhojiť ani postupom podľa § 31 ods. 1, ods. 5 zákona č. 97/2013 Z. z. o pozemkových spoločenstvách, ktorým bol s účinnosťou od 1. októbra 2013 zrušený zákon č. 181/1993 Z. z. o pozemkových spoločenstvách.“
+  *Poznámka:* Zrušeným predpisom bol zákon č. 181/1995 Z. z.; v texte rozhodnutia je uvedený rok 1993.
 
 ### § 32
 
