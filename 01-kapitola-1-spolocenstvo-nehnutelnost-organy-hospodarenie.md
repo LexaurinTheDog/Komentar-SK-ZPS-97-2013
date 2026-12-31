@@ -75,6 +75,12 @@ Odsek 3 obsahuje zákaz drobenia: pri prevode alebo prechode podielu nesmie vzni
 
 Príklad: Vlastník podielu zodpovedajúceho 3 000 m2 nemôže previesť na kupujúceho polovicu podielu (1 500 m2), lebo by vznikli dva podiely pod hranicou 2 000 m2; môže však previesť celý podiel. Vlastník podielu zodpovedajúceho 5 000 m2 môže previesť časť zodpovedajúcu 2 500 m2, pretože obidva výsledné podiely dosahujú aspoň 2 000 m2.
 
+<a name="jud-sk-e17f6825"></a>
+
+**Zlúčenie podielov pri dedení (§ 2 ods. 3).** Všetci dedičia už boli spoluvlastníkmi spoločnej nehnuteľnosti. Podiel poručiteľa zanikol a podiely dedičov sa zväčšili. Ústavný súd mal výhrady k vysvetleniu krajského súdu o hranici 2 000 m². Za rozhodujúce považoval, že pri zlúčení podielov môže vzniknúť aj podiel s menšou výmerou. Záver okresného súdu posúdil aj vo väzbe na § 24 ods. 1 zákona č. 180/1995 Z. z. Ústavnú sťažnosť odmietol ako zjavne neopodstatnenú.
+
+*ÚS SR, uznesenie [I. ÚS 341/2026](https://www.ustavnysud.sk/docDownload/e17f6825-56b2-4ea0-8c11-049e3c787a9a) z 9. 6. 2026, ECLI:SK:USSR:2026:1.US.341.2026.1, výrok a body 20 až 22 a 29 až 31.* · [Karta rozhodnutia](judikatura/US-SR-I-US-341-2026.md)
+
 #### Založenie a vznik spoločenstva
 
 ### § 3
@@ -591,7 +597,7 @@ Príklad: Na riadnom zasadnutí sa zúčastní 35 % hlasov. Výbor zvolá mimori
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4Obdo/19/2018](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf) — 30. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-19-2018.md)
+- *NS SR* [4Obdo/19/2018](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf) — 30. 12. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-19-2018.md)
   > „Rovnako je minimálne sporná analógia spoločenstva vlastníkov bytov, a teda právna úprava zákona o vlastníctve bytov a nebytových priestorov (zákon č. 182/1993 Z. z.), a to vzhľadom na špecifickosť a osobitosť pozemkových spoločenstiev. Berúc do úvahy historický vývoj pozemkových spoločenstiev v kontexte meniacich sa právnych úprav, v znení nových zákonov (č. 181/1995 Z. z. a č. 97/2013 Z. z.), dôvodových správ, ako aj odbornej literatúry, dovolací súd konštatuje, že žaloba proti rozhodnutiu zhromaždenia pozemkového spoločenstva bude podaná včas, ak bude podaná v trojročnej premlčacej lehote, ktorá sa bude počítať odo dňa prijatia rozhodnutia zhromaždenia.“
 
 ### § 16
