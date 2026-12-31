@@ -6,7 +6,7 @@
 | Spisová značka | 4Obdo/19/2018 |
 | ECLI | ECLI:SK:NSSR:2019:7715209296.1 |
 | Dátum rozhodnutia | 30. 12. 2019 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2013/97/20181001.html#paragraf-15) |
 

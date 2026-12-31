@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [97/2013 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2013/97/)
 
-Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
+Vyťažených bolo 18 judikatúrnych téz z 16 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -16,6 +16,12 @@ Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 - *NSS SR* [2Svk/33/2025](judikatura/NSS-SR-2Svk-33-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/552846a7-ee2e-4816-837e-1bff27976d2f)) — 17. 6. 2026, rozsudok, citovaná pasáž
   > „Pozemkové spoločenstvo združuje vlastníkov pozemkov, pričom títo spoločne rozhodujú o hospodárení s ich pozemkami, resp. na ich pozemkoch. Uvedené je možné oprieť o § 1 zákona č. 97/2013 Z. z. o pozemkových spoločenstvách v účinnom znení (ďalej len „zákon o pozemkových spoločenstvách“) ďalej dotváraný nasledujúcimi ustanoveniami tohto zákona. Pozemkové spoločenstvá teda vykonávajú svoju činnosť priamo na základe vôle svojich členov.“
+
+### [§ 2](01-kapitola-1-spolocenstvo-nehnutelnost-organy-hospodarenie.md)
+
+- *ÚS SR* [I. ÚS 341/2026](judikatura/US-SR-I-US-341-2026.md) ([odkaz na rozhodnutie](https://www.ustavnysud.sk/docDownload/e17f6825-56b2-4ea0-8c11-049e3c787a9a))
+
+  > „No už citovaný záver okresného súdu je v súlade ako s § 2 ods. 3 zákona č. 97/2013 Z. z. za čiarkou, v zmysle ktorého zlúčením podielov môže vzniknúť podiel, ktorému zodpovedá výmera menšia než 2 000 m2, tak aj s § 24 ods. 1 zákona č. 180/1995 Z. z. v zmysle ktorého, ak majú na základe rozhodnutia o dedičstve vzniknúť k jestvujúcim pozemkom spoluvlastnícke podiely, za situácie, keď sa podiel na pozemku spoluvlastníka zvyšuje iným podielom alebo časťou podielu na tom istom pozemku a vlastníctvo prevádzaného podielu alebo podielu, ktorý bol predmetom prechodu vlastníckeho práva zanikne, neplatia podmienky uvedené v § 23.“
 
 ### [§ 4](01-kapitola-1-spolocenstvo-nehnutelnost-organy-hospodarenie.md)
 
@@ -69,7 +75,7 @@ Vyťažených bolo 17 judikatúrnych téz z 15 miestnych rozhodnutí.
 
 ### [§ 15](01-kapitola-1-spolocenstvo-nehnutelnost-organy-hospodarenie.md)
 
-- *NS SR* [4Obdo/19/2018](judikatura/NS-SR-4Obdo-19-2018.md) ([plný text](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf)) — 30. 12. 2019, rozsudok, citovaná pasáž
+- *NS SR* [4Obdo/19/2018](judikatura/NS-SR-4Obdo-19-2018.md) ([plný text](https://www.nsud.sk/data/att/90f/639294.7ea02e.pdf)) — 30. 12. 2019, uznesenie, citovaná pasáž
   > „Rovnako je minimálne sporná analógia spoločenstva vlastníkov bytov, a teda právna úprava zákona o vlastníctve bytov a nebytových priestorov (zákon č. 182/1993 Z. z.), a to vzhľadom na špecifickosť a osobitosť pozemkových spoločenstiev. Berúc do úvahy historický vývoj pozemkových spoločenstiev v kontexte meniacich sa právnych úprav, v znení nových zákonov (č. 181/1995 Z. z. a č. 97/2013 Z. z.), dôvodových správ, ako aj odbornej literatúry, dovolací súd konštatuje, že žaloba proti rozhodnutiu zhromaždenia pozemkového spoločenstva bude podaná včas, ak bude podaná v trojročnej premlčacej lehote, ktorá sa bude počítať odo dňa prijatia rozhodnutia zhromaždenia.“
 
 ### [§ 16](01-kapitola-1-spolocenstvo-nehnutelnost-organy-hospodarenie.md)
